@@ -400,7 +400,7 @@ Marketplaces: <https://www.ss.lv/en>, <https://pp.lv/>
 
 Price Comparison: <https://kaina24.lt/> *, <https://kainos.lt/> *
 
-Stores: <https://pigu.lt/>, <https://www.rde.lt/>, <https://itwork.lt/>, <https://ocpc.lt/>, <https://topocentras.lt/>, <https://www.kilobaitas.lt/>, <https://skytech.lt/>, <https://senukai.lt/> * [^1], <https://pirkeu.lt/> *
+Stores: <https://pigu.lt/>, <https://www.rde.lt/>, <https://itwork.lt/>, <https://ocpc.lt/>, <https://topocentras.lt/>, <https://www.kilobaitas.lt/>, <https://skytech.lt/>, <https://senukai.lt/> * [^1], <https://pirkeu.lt/> *, <https://www.skytech.lt/>, <https://www.varle.lt/>, <https://baitukas.lt/>, <https://bigbox.lt/>
 
 Marketplaces: 
  
