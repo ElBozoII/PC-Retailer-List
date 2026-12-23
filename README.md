@@ -390,7 +390,7 @@ Marketplaces:
  
 ## Latvia
 
-Price Comparison: <https://www.kurpirkt.lv/>, <https://salidzini.lv/> *, <https://ceno.lv/en/>
+Price Comparison: <https://www.kurpirkt.lv/>, <https://salidzini.lv/> *, <https://ceno.lv/en/>, <https://priceinfo.lv/>
 
 Stores: <https://maxtrade.lv/> *, <https://m79.lv/> *, <https://www.1a.lv/>, <https://rd.lv/>, <https://220.lv/>, <https://www.4games.pro/en/>, <https://balticdata.lv/en/>, <https://oreol.eu/>, <https://dateks.lv/>
 
